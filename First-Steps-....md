@@ -4,4 +4,4 @@ Downlaod CAKEPHP framework.
 
 Copy from CAKEPHP framework directory Cake ( at lib/Cake ) to PHKAPA directory lib/ .
 
-goto http://phkapa.phalkaline.eu/wiki/doku.php/install#installation to start using .. .
+goto http://wiki.phkapa.net/doku.php/install to start using .. .
