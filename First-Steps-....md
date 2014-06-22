@@ -1,27 +1,21 @@
-Download PHKAPA.
+## Git install 
+( phkapa and submodules cakephp and dompdf )
 
-Submodules install ( cakephp and dompdf )
+git clone --recursive https://github.com/pHAlkaline/phkapa.git
 
----------
+or
 
-cd /var/www/yourapp/
+git clone https://github.com/pHAlkaline/phkapa.git
 
-git submodule add https://github.com/cakephp/cakephp.git lib/cakephp
+git submodule init
 
-git add .gitmodules
-
-
-git submodule add https://github.com/dompdf/dompdf.git vendors/dompdf
-
-git add .gitmodules
-
+git submodule update
 
 cd vendors/dompdf
 
 git submodule init
 
 git submodule update
-
 
 ------
 and goto http://wiki.phkapa.net/doku.php/install to start using .. .
