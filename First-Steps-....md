@@ -1,5 +1,5 @@
 ## Git install 
-( phkapa and submodules cakephp and dompdf )
+( phkapa and submodules cakephp  )
 
 git clone --recursive https://github.com/pHAlkaline/phkapa.git
 
