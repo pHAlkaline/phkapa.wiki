@@ -9,7 +9,7 @@
 
 `git clone https://github.com/pHAlkaline/phkapa.git`
 
-cd phkapa directory 
+`cd [phkapa directory] `
 
 `composer update`
 
