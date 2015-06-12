@@ -4,18 +4,13 @@
   * MySQL 5 or higher
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
 
-## Git install 
-( phkapa and submodule cakephp )
-
-git clone --recursive https://github.com/pHAlkaline/phkapa.git
-
-or
+## Git/Composer install 
+( phkapa and cakephp )
 
 git clone https://github.com/pHAlkaline/phkapa.git
 
-git submodule init
+cd phkapa directory 
 
-git submodule update
+composer update
 
-------
 and goto http://wiki.phkapa.net/doku.php/install to start using .. .
