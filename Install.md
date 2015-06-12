@@ -7,10 +7,10 @@
 ## Git/Composer install 
 ( phkapa and cakephp )
 
-git clone https://github.com/pHAlkaline/phkapa.git
+`git clone https://github.com/pHAlkaline/phkapa.git`
 
 cd phkapa directory 
 
-composer update
+`composer update`
 
 and goto http://wiki.phkapa.net/doku.php/install to start using .. .
