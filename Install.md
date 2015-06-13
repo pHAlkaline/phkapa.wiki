@@ -4,7 +4,7 @@
   * MySQL 5 or higher
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
 
-## Git/Composer install 
+## With Git and Composer 
 
 Run:
 
@@ -16,7 +16,7 @@ Run:
 
 and goto http://wiki.phkapa.net/doku.php/install to start using ...
 
-## Use Composer
+## With Composer
 
 You can install pHKapa using [Composer](https://getcomposer.org/)
 
