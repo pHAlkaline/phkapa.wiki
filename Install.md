@@ -41,7 +41,7 @@ Run:
 
 `cd [phkapa directory] `
 
-`git clone -b 2.7.2 http://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
+`git clone -b 2.8.3 http://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
 
 and goto http://wiki.phkapa.net/doku.php/install to start using ...
 
