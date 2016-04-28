@@ -1,7 +1,8 @@
 ## Requirements
-  * HTTP Server. For example: Apache. mod_rewrite is preferred, but by no means required
-  * PHP 5.3 or greater.
-  * MySQL 5 or higher
+  * HTTP Server with mod_rewrite or similar.
+  * PHP 5.3 or higher.
+  * PHP Ext mcrypt.
+  * MySQL 5.1 or higher.
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
 
 ## With Composer
