@@ -14,8 +14,6 @@ Download Composer or update:
 
 Run:
 
-Run:
-
 If Composer is installed globally, run:
 
 `composer create-project -s stable phalkaline/phkapa [phkapa_directory]` for stable version 
