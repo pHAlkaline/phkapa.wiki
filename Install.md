@@ -14,11 +14,19 @@ Download Composer or update:
 
 Run:
 
-`php composer.phar create-project -s stable phalkaline/phkapa [phkapa_directory]`
+Run:
 
 If Composer is installed globally, run:
 
-`composer create-project -s stable phalkaline/phkapa [phkapa_directory]`
+`composer create-project -s stable phalkaline/phkapa [phkapa_directory]` for stable version 
+
+`composer create-project -s dev phalkaline/phkapa [phkapa_directory]` for latest dev version
+
+else 
+
+`php composer.phar create-project -s stable phalkaline/phkapa [phkapa_directory]` for stable version
+
+`php composer.phar create-project -s dev phalkaline/phkapa [phkapa_directory]` for latest dev version
 
 and goto http://wiki.phkapa.net/doku.php/install to start using .. .
 
@@ -42,7 +50,13 @@ Run:
 
 `cd [phkapa directory] `
 
-`git clone -b 2.9.1 http://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
+`git clone -b 2.9.2 http://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
+
+`cd [phkapa directory]/app/Plugin `
+
+`git clone --single-branch --branch 2.2 git://github.com/cakephp/debug_kit.git DebugKit`
+
+`git clone https://github.com/ceeram/clear_cache.git ClearCache`
 
 and goto http://wiki.phkapa.net/doku.php/install to start using ...
 
