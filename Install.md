@@ -26,7 +26,7 @@ else
 
 `php composer.phar create-project -s dev phalkaline/phkapa [phkapa_directory]` for latest dev version
 
-and goto http://wiki.phkapa.net/doku.php/install to start using .. .
+and goto http://wiki.phkapa.net/install to start using .. .
 
 ## With Git and Composer 
 
@@ -38,7 +38,7 @@ Run:
 
 `composer update`
 
-and goto http://wiki.phkapa.net/doku.php/install to start using ...
+and goto http://wiki.phkapa.net/install to start using ...
 
 ## With Git
 
@@ -56,5 +56,5 @@ Run:
 
 `git clone https://github.com/ceeram/clear_cache.git ClearCache`
 
-and goto http://wiki.phkapa.net/doku.php/install to start using ...
+and goto http://wiki.phkapa.net/install to start using ...
 
