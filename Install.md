@@ -1,60 +1,35 @@
-## Requirements
-  * HTTP Server with mod_rewrite or similar.
-  * PHP 5.3 or higher.
-  * PHP Ext mcrypt.
-  * MySQL 5.1 or higher.
-  * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
+pHKapa Nonconformity Management is designed to help you correct and eliminate the root causes of nonconformities, considering the development and efficiency of companies.\\ 
+A immediate solution to create any kind of action in order to register and help eliminate the cause or avoid potential nonconformities.\\
 
-## With Composer
+Features:\\
+Actions, Action Effectiveness, Action Type, Ticktes, Ticket Type, Related Ticket, Attach Documents, Add Comments, Access/Restrict User to Ticket and Stages, Simple Notifications including Email Notification.\\
+Associate Tickets to CAPA Workflow ( Stages ), Activity, Process, Category, Cause, Origin, Priority, Safety, Supplier \\
 
-You can install pHKapa using [Composer](https://getcomposer.org/)
+Tracks:\\
+History/Revision for Ticket and Action, Verify Ticket/Action User, Modify Ticket/Action User, Close Ticket/Action User, Last Modification User, Last Modification Date, Registar User and many more\\
 
-Download Composer or update: 
-`composer self-update`
+[[https://phkapa.net|Download Here]]
 
-Run:
+[[Welcome|Welcome]]
 
-If Composer is installed globally, run:
+[[Requirements|Requirements]]
 
-`composer create-project -s stable phalkaline/phkapa [phkapa_directory]` for stable version 
+[[Install|Install]]
 
-`composer create-project -s dev phalkaline/phkapa [phkapa_directory]` for latest dev version
+[[Administration|Users and Access]] 
 
-else 
+[[pHKapaAdministration|pHKapa Setup]]
 
-`php composer.phar create-project -s stable phalkaline/phkapa [phkapa_directory]` for stable version
+[[pHKapa|Using pHKapa]]
 
-`php composer.phar create-project -s dev phalkaline/phkapa [phkapa_directory]` for latest dev version
+[[Settings|More Settings]]
 
-and goto http://wiki.phkapa.net/install to start using .. .
+[[Translate|Translate]]
 
-## With Git and Composer 
+[[Troubleshooting|Troubleshooting and Debug]]
 
-Run:
-
-`git clone https://github.com/pHAlkaline/phkapa.git`
-
-`cd [phkapa directory] `
-
-`composer update`
-
-and goto http://wiki.phkapa.net/install to start using ...
-
-## With Git
-
-Run:
-
-`git clone https://github.com/pHAlkaline/phkapa.git`
-
-`cd [phkapa directory] `
-
-`git clone -b 2.9.2 http://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
-
-`cd [phkapa directory]/app/Plugin `
-
-`git clone --single-branch --branch 2.2 git://github.com/cakephp/debug_kit.git DebugKit`
-
-`git clone https://github.com/ceeram/clear_cache.git ClearCache`
-
-and goto http://wiki.phkapa.net/install to start using ...
-
+* **Official website**: [[https://phkapa.net|https://phkapa.net]]\\
+* pHKapa is a complicated piece of software, and is released under Open Source license, it costs thousands of hours to develop and test.If you find pHKapa valuable and if you would consider a donation -> [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3XPHC4Z3YJW88|Donate]] , you will receive some extra plugins ( Print Report , CSV Excel Export and Install )\\
+* Community Forum , Help and Mailing List at Google Groups -> [[http://groups.google.com/group/phkapa|pHKapa Google Group]]\\
+* Join project and get access to pHKapa FULL PACK for free. Contribute with new features, pull requests, translations, bug reports ... follow development at -> [[https://github.com/pHAlkaline/phkapa|pHKapa Repository]] \\
+* Other subjects contact [[http://phalkaline.net|pHAlkaline]]
